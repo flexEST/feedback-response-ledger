@@ -1,0 +1,18 @@
+{
+  "events": [
+    {"id":"e1","feedback":"F-101","type":"submit","revision":1},
+    {"id":"e2","feedback":"F-101","type":"acknowledge","revision":1},
+    {"id":"e3","feedback":"F-101","type":"respond","revision":1,"decision":"needs-info"},
+    {"id":"e4","feedback":"F-101","type":"amend","revision":1,"decision":"accepted","replaces":"e3"},
+    {"id":"e5","feedback":"F-102","type":"submit","revision":1},
+    {"id":"e6","feedback":"F-102","type":"respond","revision":1,"decision":"declined"},
+    {"id":"e7","feedback":"F-102","type":"withdraw","revision":1},
+    {"id":"e8","feedback":"F-102","type":"reopen","revision":2},
+    {"id":"e9","feedback":"F-102","type":"respond","revision":1,"decision":"accepted"},
+    {"id":"e10","feedback":"F-103","type":"submit","revision":1},
+    {"id":"e11","feedback":"F-103","type":"acknowledge","revision":1},
+    {"id":"e12","feedback":"F-103","type":"respond","revision":1,"decision":"declined"},
+    {"id":"e13","feedback":"F-103","type":"respond","revision":1,"decision":"declined"},
+    {"id":"e14","feedback":"F-103","type":"respond","revision":1,"decision":"accepted"}
+  ]
+}
